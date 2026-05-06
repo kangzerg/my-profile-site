@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>강저그 - Freelance Automation Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-white bg-black">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-black/80 backdrop-blur">
+        <div class="max-w-7xl mx-auto px-8 py-6">
+            <div class="flex justify-between items-center">
+                <div class="text-lg font-bold tracking-widest">KANGJEO</div>
+                <div class="hidden md:flex gap-8">
+                    <a href="#home" class="nav-link text-sm tracking-widest hover:text-gray-400 transition">01/ HOME</a>
+                    <a href="#about" class="nav-link text-sm tracking-widest hover:text-gray-400 transition">02/ ABOUT</a>
+                    <a href="#skills" class="nav-link text-sm tracking-widest hover:text-gray-400 transition">03/ SKILLS</a>
+                    <a href="#portfolio" class="nav-link text-sm tracking-widest hover:text-gray-400 transition">04/ PORTFOLIO</a>
+                    <a href="#contact" class="nav-link text-sm tracking-widest hover:text-gray-400 transition">05/ CONTACT</a>
+                </div>
+                <button id="menu-toggle" class="md:hidden text-2xl">☰</button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pt-4 border-t border-gray-800 mt-4">
+                <a href="#about" class="block py-2 text-sm tracking-widest hover:text-gray-400">02/ ABOUT</a>
+                <a href="#skills" class="block py-2 text-sm tracking-widest hover:text-gray-400">03/ SKILLS</a>
+                <a href="#portfolio" class="block py-2 text-sm tracking-widest hover:text-gray-400">04/ PORTFOLIO</a>
+                <a href="#contact" class="block py-2 text-sm tracking-widest hover:text-gray-400">05/ CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen bg-black flex items-center justify-center relative overflow-hidden pt-16">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-gray-600 to-transparent rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="mb-8">
+                        <p class="text-gray-500 text-sm tracking-widest mb-4">// FREELANCE SPECIALIST</p>
+                        <h1 class="text-7xl md:text-8xl font-bold leading-tight mb-6">
+                            <span class="text-white">AUTOMATION</span>
+                            <br />
+                            <span class="text-gray-600">DEVELOPER</span>
+                        </h1>
+                    </div>
+
+                    <p class="text-gray-400 text-sm tracking-widest mb-8">강저그 / Business Process Automation Expert</p>
+
+                    <p class="text-gray-500 text-xs tracking-widest mb-12">// ENTERPRISE SOLUTIONS</p>
+
+                    <p class="text-gray-400 leading-relaxed mb-12 max-w-md text-sm">
+                        With 25 years of development expertise, I specialize in automating complex business workflows.
+                        Leveraging cutting-edge technologies to streamline operations and maximize efficiency.
+                    </p>
+
+                    <a href="#portfolio" class="inline-block px-8 py-3 border border-gray-600 text-white hover:bg-gray-900 transition tracking-widest text-sm">
+                        EXPLORE MY WORK
+                    </a>
+                </div>
+
+                <div class="hidden md:block relative h-96">
+                    <div class="absolute inset-0 bg-gradient-to-br from-gray-700 to-black rounded-lg opacity-50 blur-2xl"></div>
+                    <div class="absolute inset-0 border border-gray-700 rounded-lg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-8">
+            <p class="text-gray-500 text-sm tracking-widest mb-12">02/ ABOUT ME</p>
+
+            <div class="grid md:grid-cols-3 gap-12 mb-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8">Professional Journey</h2>
+                    <p class="text-gray-400 leading-relaxed">
+                        Over two decades of experience in software development and enterprise solutions.
+                        Recently pivoted to specialize in workflow automation and process optimization.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Experience</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-white font-semibold">25 Years</p>
+                            <p class="text-gray-500 text-sm">Software Development</p>
+                        </div>
+                        <div>
+                            <p class="text-white font-semibold">50+ Projects</p>
+                            <p class="text-gray-500 text-sm">Successfully Delivered</p>
+                        </div>
+                        <div>
+                            <p class="text-white font-semibold">Enterprise Focus</p>
+                            <p class="text-gray-500 text-sm">Large-scale Automation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Mission</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Transforming manual processes into intelligent automation.
+                        Delivering solutions that save time, reduce costs, and enhance productivity.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-8">
+            <p class="text-gray-500 text-sm tracking-widest mb-12">03/ CORE COMPETENCIES</p>
+
+            <div class="grid md:grid-cols-4 sm:grid-cols-2 gap-6">
+                <div class="bg-gray-950 border border-gray-800 p-8 hover:border-gray-700 transition">
+                    <div class="text-3xl mb-4">☕</div>
+                    <h3 class="font-bold mb-2 tracking-wide">JAVA</h3>
+                    <p class="text-gray-500 text-sm">Enterprise Application Development</p>
+                </div>
+
+                <div class="bg-gray-950 border border-gray-800 p-8 hover:border-gray-700 transition">
+                    <div class="text-3xl mb-4">⚡</div>
+                    <h3 class="font-bold mb-2 tracking-wide">JAVASCRIPT</h3>
+                    <p class="text-gray-500 text-sm">Web Frontend & Backend Solutions</p>
+                </div>
+
+                <div class="bg-gray-950 border border-gray-800 p-8 hover:border-gray-700 transition">
+                    <div class="text-3xl mb-4">📱</div>
+                    <h3 class="font-bold mb-2 tracking-wide">SAP FIORI</h3>
+                    <p class="text-gray-500 text-sm">UI5 Enterprise Applications</p>
+                </div>
+
+                <div class="bg-gray-950 border border-gray-800 p-8 hover:border-gray-700 transition">
+                    <div class="text-3xl mb-4">⚙️</div>
+                    <h3 class="font-bold mb-2 tracking-wide">N8N</h3>
+                    <p class="text-gray-500 text-sm">Workflow Automation Platform</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-32 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-8">
+            <p class="text-gray-500 text-sm tracking-widest mb-12">04/ SELECTED WORKS</p>
+
+            <div class="grid md:grid-cols-3 sm:grid-cols-2 gap-8 mb-16">
+                <!-- Project 1 -->
+                <div class="group bg-gray-950 border border-gray-800 overflow-hidden hover:border-gray-700 transition">
+                    <div class="h-48 bg-gradient-to-br from-gray-800 to-black relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-900 text-gray-400 text-xs tracking-widest rounded">N8N</span>
+                            <span class="px-3 py-1 bg-gray-900 text-gray-400 text-xs tracking-widest rounded">AUTOMATION</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">n8n Workflow Automation</h3>
+                        <p class="text-gray-500 text-sm mb-4">
+                            Enterprise workflow automation solution integrating multiple systems for seamless operations.
+                        </p>
+                        <a href="#" class="inline-block text-gray-400 hover:text-white text-xs tracking-widest transition">LEARN MORE →</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group bg-gray-950 border border-gray-800 overflow-hidden hover:border-gray-700 transition">
+                    <div class="h-48 bg-gradient-to-br from-gray-800 to-black relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-900 text-gray-400 text-xs tracking-widest rounded">FIORI</span>
+                            <span class="px-3 py-1 bg-gray-900 text-gray-400 text-xs tracking-widest rounded">UI5</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">SAP Fiori Custom App</h3>
+                        <p class="text-gray-500 text-sm mb-4">
+                            Modern UI5 application with Fiori elements for enhanced user experience.
+                        </p>
+                        <a href="#" class="inline-block text-gray-400 hover:text-white text-xs tracking-widest transition">LEARN MORE →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group bg-gray-950 border border-gray-800 overflow-hidden hover:border-gray-700 transition">
+                    <div class="h-48 bg-gradient-to-br from-gray-800 to-black relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-900 text-gray-400 text-xs tracking-widest rounded">JAVA</span>
+                            <span class="px-3 py-1 bg-gray-900 text-gray-400 text-xs tracking-widest rounded">SPRING</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">Java Backend System</h3>
+                        <p class="text-gray-500 text-sm mb-4">
+                            High-performance REST API server built with Spring framework for enterprise applications.
+                        </p>
+                        <a href="#" class="inline-block text-gray-400 hover:text-white text-xs tracking-widest transition">LEARN MORE →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-900 pt-12">
+                <a href="#contact" class="inline-block px-8 py-3 border border-gray-600 text-white hover:bg-gray-900 transition tracking-widest text-sm">
+                    VIEW ALL PROJECTS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-black border-t border-gray-900">
+        <div class="max-w-4xl mx-auto px-8">
+            <p class="text-gray-500 text-sm tracking-widest mb-12">05/ LET'S WORK TOGETHER</p>
+
+            <h2 class="text-5xl font-bold mb-8">Get In Touch</h2>
+
+            <p class="text-gray-400 mb-12 leading-relaxed">
+                I'm always interested in hearing about new projects and opportunities.
+                Whether you have a question or just want to say hi, feel free to reach out.
+            </p>
+
+            <div class="space-y-6 mb-12">
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-600 tracking-widest text-sm">EMAIL</span>
+                    <a href="mailto:android.kangzerg@gmail.com" class="text-white hover:text-gray-400 transition">
+                        android.kangzerg@gmail.com
+                    </a>
+                    <button onclick="copyEmail()" class="ml-4 px-4 py-2 bg-gray-900 hover:bg-gray-800 text-xs tracking-widest transition rounded">
+                        COPY
+                    </button>
+                </div>
+
+                <input type="hidden" id="email-input" value="android.kangzerg@gmail.com">
+            </div>
+
+            <div class="border-t border-gray-900 pt-12">
+                <p class="text-gray-600 text-sm tracking-widest">Response time: Within 24 hours</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <p class="text-gray-600 text-sm tracking-widest">© 2024-2026 강저그 / Automation Developer</p>
+                <div class="flex gap-6">
+                    <a href="mailto:android.kangzerg@gmail.com" class="text-gray-600 hover:text-white transition text-sm tracking-widest">EMAIL</a>
+                    <a href="#" class="text-gray-600 hover:text-white transition text-sm tracking-widest">LINKEDIN</a>
+                    <a href="#" class="text-gray-600 hover:text-white transition text-sm tracking-widest">GITHUB</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // IntersectionObserver for Navigation Links
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const options = {
+            threshold: 0.3
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => link.classList.remove('text-white'));
+                    navLinks.forEach(link => link.classList.add('text-gray-500'));
+                    const activeLink = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+                    if (activeLink) {
+                        activeLink.classList.remove('text-gray-500');
+                        activeLink.classList.add('text-white', 'font-bold');
+                    }
+                }
+            });
+        }, options);
+
+        sections.forEach(section => observer.observe(section));
+
+        // Copy Email to Clipboard
+        function copyEmail() {
+            const emailInput = document.getElementById('email-input');
+            const email = emailInput.value;
+
+            navigator.clipboard.writeText(email).then(() => {
+                const btn = event.target;
+                const originalText = btn.textContent;
+                btn.textContent = 'COPIED!';
+
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            });
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
